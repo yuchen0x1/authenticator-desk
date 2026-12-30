@@ -1,0 +1,13 @@
+title = "authenticator-desk gitleaks config"
+
+# 在默认规则基础上，仅对测试夹具中的合成密钥做白名单，不删除任何检测规则。
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Synthetic TOTP secrets used only in unit test fixtures"
+paths = [
+  '''^src-tauri/tests/.*''',
+  '''^src/lib/schemas\.test\.ts$''',
+  '''^src/components/accounts/AccountDialog\.test\.tsx$''',
+]
