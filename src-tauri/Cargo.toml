@@ -29,7 +29,7 @@ tauri-build = { version = "2.7.5", features = [] }
 [dependencies]
 aes-gcm = { version = "0.11.1", features = ["zeroize"] }
 argon2 = { version = "0.6.0", features = ["zeroize"] }
-base32 = "0.5.1"
+base32 = "1.0.0"
 chrono = { version = "0.4.45", features = ["serde"] }
 hmac = "0.13.0"
 rand = "0.10.4"
