@@ -4,6 +4,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    open-pull-requests-limit: 3
     groups:
       frontend-dev:
         dependency-type: development
@@ -12,6 +13,7 @@ updates:
     directory: /src-tauri
     schedule:
       interval: weekly
+    open-pull-requests-limit: 3
     groups:
       rust-compatible:
         applies-to: version-updates
@@ -21,6 +23,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    open-pull-requests-limit: 3
     groups:
       workflow-actions:
         applies-to: version-updates
